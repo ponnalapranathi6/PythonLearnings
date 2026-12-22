@@ -33,12 +33,6 @@ Python/
 - Build practical projects using Python.
 - Progress towards Generative AI and AI/ML engineering.
 
-## 🛠️ Technologies & Tools
-
-- Python
-- Visual Studio Code
-- Git & GitHub
-
 ---
 
 *Learning by doing, improving one concept at a time.* 🌱
