@@ -1,18 +1,19 @@
-# Python Journey 🐍
+# Python for AI/ML 🐍
 
 A repository documenting my journey of learning Python and building a strong foundation for Artificial Intelligence and Machine Learning.
 
 ## 📚 Learning Progress
 
-| Day | Topics Covered |
-|---|---|
+| Day    | Topics Covered                   |
+| ------ | -------------------------------- |
 | Day 01 | Variables, Data Types, Operators |
-| Day 02 | Strings, Lists |
+| Day 02 | Strings, Lists                   |
+| Day 03 | Tuples, Dictionaries, Sets       |
 
 ## 📂 Repository Structure
 
 ```text
-Python/
+PythonLearnings/
 ├── Day-01/
 │   ├── Variables/
 │   ├── Data types/
@@ -21,6 +22,11 @@ Python/
 ├── Day-02/
 │   ├── Strings/
 │   └── Lists/
+│
+├── Day-03/
+│   ├── Tuples/
+│   ├── Dictionaries/
+│   └── Sets/
 │
 └── README.md
 ```
@@ -32,7 +38,3 @@ Python/
 - Explore Data Science and Machine Learning.
 - Build practical projects using Python.
 - Progress towards Generative AI and AI/ML engineering.
-
----
-
-*Learning by doing, improving one concept at a time.* 🌱
