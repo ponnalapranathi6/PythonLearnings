@@ -1,22 +1,17 @@
-# Python for AI/ML 🐍
+# 🐍 Python Learning Journey
 
-A repository documenting my journey of learning Python and building a strong foundation for Artificial Intelligence and Machine Learning.
+A structured collection of my Python notes, practice programs, and coding exercises as I build a foundation for Artificial Intelligence and Machine Learning.
 
-## 📚 Learning Progress
-
-| Day    | Topics Covered                   |
-| ------ | -------------------------------- |
-| Day 01 | Variables, Data Types, Operators |
-| Day 02 | Strings, Lists                   |
-| Day 03 | Tuples, Dictionaries, Sets       |
+---
 
 ## 📂 Repository Structure
 
 ```text
 PythonLearnings/
+│
 ├── Day-01/
 │   ├── Variables/
-│   ├── Data types/
+│   ├── Data Types/
 │   └── Operators/
 │
 ├── Day-02/
@@ -24,17 +19,40 @@ PythonLearnings/
 │   └── Lists/
 │
 ├── Day-03/
-│   ├── Tuples/
+│   └── Tuples/
+│
+├── Day-04/
 │   ├── Dictionaries/
 │   └── Sets/
 │
 └── README.md
 ```
 
-## 🎯 Learning Goals
+## 📖 Topics Covered
+
+| No. | Topic               | Status |
+| :-: | ------------------- | :----: |
+| 01  | Python Fundamentals |   ✅   |
+| 02  | Strings             |   ✅   |
+| 03  | Lists               |   ✅   |
+| 04  | Tuples              |   ✅   |
+| 05  | Dictionaries        |   ✅   |
+| 06  | Sets                |   ✅   |
+
+## 🛠️ Tools & Technologies
+
+- Python
+- Visual Studio Code
+- Git
+- GitHub
+
+## 🎯 Learning Objectives
 
 - Strengthen Python programming fundamentals.
-- Practise problem-solving through coding exercises.
-- Explore Data Science and Machine Learning.
-- Build practical projects using Python.
-- Progress towards Generative AI and AI/ML engineering.
+- Develop logical and problem-solving skills.
+- Gain hands-on coding experience.
+- Build a foundation for AI/ML development.
+
+---
+
+_Consistency in learning. Progress through practice._ 🌱
