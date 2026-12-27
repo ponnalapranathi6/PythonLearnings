@@ -14,4 +14,5 @@ for keys, values in student.items():
     print(keys,":",values)
 
 #Check keys existence
-print(student.get("age"))
+print("age" in student)
+print("name" in student)
