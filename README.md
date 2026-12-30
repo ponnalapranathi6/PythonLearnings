@@ -45,8 +45,11 @@ A structured collection of my Python learning journey, covering fundamental conc
 - Parameters and Arguments
 - Positional and Keyword Arguments
 - Default Arguments
+- Variable-Length Arguments (\*args and \*\*kwargs)
 - Return Statement
 - Local and Global Variables
+- Lambda Functions
+- Recursion
 
 ## 🎯 Learning Goals
 
