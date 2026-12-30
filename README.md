@@ -1,58 +1,60 @@
-# 🐍 Python Learning Journey
+# Python Learnings 🐍
 
-A structured collection of my Python notes, practice programs, and coding exercises as I build a foundation for Artificial Intelligence and Machine Learning.
+A structured collection of my Python learning journey, covering fundamental concepts, data structures, problem-solving, and core programming concepts.
 
----
+## 📚 Learning Progress
 
-## 📂 Repository Structure
+| Day    | Topics Covered                                                  | Status      |
+| ------ | --------------------------------------------------------------- | ----------- |
+| Day-01 | Variables, Data Types, Operators, Input/Output, Type Conversion | Completed   |
+| Day-02 | Strings and Lists                                               | Completed   |
+| Day-03 | Tuples                                                          | Completed   |
+| Day-04 | Dictionaries and Sets                                           | Completed   |
+| Day-05 | Conditional Statements and Loops                                | Completed   |
+| Day-06 | Functions and Arguments                                         | In Progress |
 
-```text
-PythonLearnings/
-│
-├── Day-01/
-│   ├── Variables/
-│   ├── Data Types/
-│   └── Operators/
-│
-├── Day-02/
-│   ├── Strings/
-│   └── Lists/
-│
-├── Day-03/
-│   └── Tuples/
-│
-├── Day-04/
-│   ├── Dictionaries/
-│   └── Sets/
-│
-└── README.md
-```
+## 📖 Concepts Learned
 
-## 📖 Topics Covered
+### 1. Python Fundamentals
 
-| No. | Topic               | Status |
-| :-: | ------------------- | :----: |
-| 01  | Python Fundamentals |   ✅   |
-| 02  | Strings             |   ✅   |
-| 03  | Lists               |   ✅   |
-| 04  | Tuples              |   ✅   |
-| 05  | Dictionaries        |   ✅   |
-| 06  | Sets                |   ✅   |
+- Variables and Data Types
+- Arithmetic, Comparison and Logical Operators
+- Input and Output
+- Type Conversion
 
-## 🛠️ Tools & Technologies
+### 2. Strings and Data Structures
 
-- Python
-- Visual Studio Code
-- Git
-- GitHub
+- String Operations and Methods
+- String Indexing and Slicing
+- Lists and List Methods
+- Tuples and Tuple Operations
+- Dictionaries and Dictionary Methods
+- Sets and Set Operations
 
-## 🎯 Learning Objectives
+### 3. Conditional Statements and Loops
+
+- if, elif and else
+- Nested Conditional Statements
+- for Loop and while Loop
+- break, continue and pass
+- Nested Loops
+
+### 4. Functions and Arguments
+
+- Defining and Calling Functions
+- Parameters and Arguments
+- Positional and Keyword Arguments
+- Default Arguments
+- Return Statement
+- Local and Global Variables
+
+## 🎯 Learning Goals
 
 - Strengthen Python programming fundamentals.
-- Develop logical and problem-solving skills.
-- Gain hands-on coding experience.
-- Build a foundation for AI/ML development.
+- Improve logical thinking and problem-solving skills.
+- Practise coding through hands-on exercises.
+- Build a strong foundation for Data Science and AI/ML.
 
 ---
 
-_Consistency in learning. Progress through practice._ 🌱
+**Learning by doing, one concept at a time!** 🌱
